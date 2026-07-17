@@ -27,6 +27,7 @@
     </script>
     <style>
         .hero-bg {
+            /* Tło hero zostawione z Unsplash jako ogólny klimat, reszta zdjęć jest Twoja */
             background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1568901346375-23c9450c58cd?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
             background-size: cover;
             background-position: center;
@@ -49,7 +50,8 @@
                 <!-- Desktop Menu -->
                 <div class="hidden md:flex items-center space-x-8 font-semibold">
                     <a href="#o-nas" class="hover:text-brand-yellow transition-colors">O nas</a>
-                    <a href="#menu" class="hover:text-brand-yellow transition-colors">Menu</a>
+                    <a href="#popularne" class="hover:text-brand-yellow transition-colors">Polecane</a>
+                    <a href="#pelne-menu" class="hover:text-brand-yellow transition-colors">Menu</a>
                     <a href="#opinie" class="hover:text-brand-yellow transition-colors">Opinie</a>
                     <a href="#kontakt" class="bg-brand-yellow text-brand-dark px-5 py-2 rounded-full hover:bg-yellow-300 transition-colors shadow-md">Kontakt</a>
                 </div>
@@ -65,7 +67,8 @@
         <div id="mobile-menu" class="hidden md:hidden bg-red-700">
             <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
                 <a href="#o-nas" class="block px-3 py-2 rounded-md text-base font-medium hover:bg-red-600">O nas</a>
-                <a href="#menu" class="block px-3 py-2 rounded-md text-base font-medium hover:bg-red-600">Menu</a>
+                <a href="#popularne" class="block px-3 py-2 rounded-md text-base font-medium hover:bg-red-600">Polecane</a>
+                <a href="#pelne-menu" class="block px-3 py-2 rounded-md text-base font-medium hover:bg-red-600">Menu</a>
                 <a href="#opinie" class="block px-3 py-2 rounded-md text-base font-medium hover:bg-red-600">Opinie</a>
                 <a href="#kontakt" class="block px-3 py-2 rounded-md text-base font-medium text-brand-yellow hover:bg-red-600">Kontakt</a>
             </div>
@@ -82,10 +85,10 @@
                 Smaki <span class="text-brand-yellow">Dzieciństwa</span> <br/>jak w latach 90!
             </h1>
             <p class="text-xl sm:text-2xl text-gray-200 mb-10 max-w-2xl mx-auto drop-shadow-md">
-                Klasyczne hamburgery, zapiekanki i comfort food. Szybko, tanio, a przede wszystkim ze smakiem, który pamiętasz.
+                Klasyczne hamburgery, zapiekanki i polski street food. Szybko, tanio, a przede wszystkim z legendarnym smakiem.
             </p>
             <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                <a href="#menu" class="bg-brand-red text-white font-bold text-lg px-8 py-4 rounded-full hover:bg-red-700 transition transform hover:scale-105 shadow-xl">
+                <a href="#pelne-menu" class="bg-brand-red text-white font-bold text-lg px-8 py-4 rounded-full hover:bg-red-700 transition transform hover:scale-105 shadow-xl">
                     Zobacz Menu
                 </a>
                 <a href="#kontakt" class="bg-white text-brand-dark font-bold text-lg px-8 py-4 rounded-full hover:bg-gray-100 transition transform hover:scale-105 shadow-xl">
@@ -112,96 +115,144 @@
                         <i class="fa-solid fa-clock-rotate-left"></i>
                     </div>
                     <h3 class="text-xl font-bold mb-3">Klimat Lat 90.</h3>
-                    <p class="text-gray-600">Miejsce, gdzie czas się zatrzymał, a smak klasycznego hamburgera od lat pozostaje niezmiennie ten sam.</p>
+                    <p class="text-gray-600">Miejsce, gdzie czas się zatrzymał. Surówka, prażona cebulka i pieczywo tworzą kompozycję, do której chętnie się wraca.</p>
                 </div>
                 <div class="bg-gray-50 p-8 rounded-2xl shadow-sm text-center hover:shadow-lg transition-shadow border border-gray-100">
                     <div class="w-16 h-16 bg-yellow-100 text-yellow-600 rounded-full flex items-center justify-center mx-auto mb-6 text-2xl">
                         <i class="fa-solid fa-wallet"></i>
                     </div>
                     <h3 class="text-xl font-bold mb-3">Na Każdą Kieszeń</h3>
-                    <p class="text-gray-600">Świetny stosunek ceny do jakości (20–40 zł). Duży zestaw zjeść można już za 25 zł, nie rezygnując ze smaku!</p>
+                    <p class="text-gray-600">Sycące porcje w świetnych cenach. Duże zestawy z colą i frytkami zjesz u nas za ułamek ceny z sieciówek!</p>
                 </div>
                 <div class="bg-gray-50 p-8 rounded-2xl shadow-sm text-center hover:shadow-lg transition-shadow border border-gray-100">
                     <div class="w-16 h-16 bg-green-100 text-green-600 rounded-full flex items-center justify-center mx-auto mb-6 text-2xl">
-                        <i class="fa-solid fa-leaf"></i>
+                        <i class="fa-solid fa-fire-burner"></i>
                     </div>
-                    <h3 class="text-xl font-bold mb-3">Świeże Produkty</h3>
-                    <p class="text-gray-600">Zawsze świeże dodatki i warzywa. Nasza cebulka, chrupiąca bułka i sosy to legendarna kompozycja.</p>
+                    <h3 class="text-xl font-bold mb-3">Prawdziwe Zapiekanki</h3>
+                    <p class="text-gray-600">Chrupiące z pieca, pełne sera i pieczarek, polane ulubionym sosem - dokładnie takie, jak z dawnych lat.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Menu -->
-    <section id="menu" class="py-20 bg-gray-50">
+    <!-- Popularne Menu ze zdjęciami usera -->
+    <section id="popularne" class="py-20 bg-gray-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex flex-col md:flex-row justify-between items-end mb-12">
                 <div>
-                    <h2 class="text-4xl font-extrabold text-brand-dark mb-4">Popularne Menu</h2>
+                    <h2 class="text-4xl font-extrabold text-brand-dark mb-4">Ulubieńcy Klientów</h2>
                     <div class="w-24 h-1 bg-brand-red rounded-full"></div>
                 </div>
-                <p class="text-gray-500 mt-4 md:mt-0 italic"><i class="fa-solid fa-utensils mr-2"></i> Comfort food, który pokochasz</p>
+                <p class="text-gray-500 mt-4 md:mt-0 italic"><i class="fa-solid fa-utensils mr-2"></i> Zobacz zdjęcia od naszych gości</p>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- Menu Item 1 -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                <!-- Pozycja 1 -->
                 <div class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-shadow group">
-                    <div class="h-48 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Hamburger Klasyczny" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="hamburger1.png" alt="Hamburger" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                     </div>
                     <div class="p-6">
                         <div class="flex justify-between items-start mb-2">
-                            <h3 class="text-xl font-bold text-gray-900">Hamburger Klasyczny</h3>
-                            <span class="bg-brand-red text-white text-sm font-bold px-3 py-1 rounded-full">Bestseller</span>
+                            <h3 class="text-xl font-bold text-gray-900">Hamburger z Dodatkami</h3>
+                            <span class="bg-brand-red text-white text-xs font-bold px-3 py-1 rounded-full uppercase">Hit</span>
                         </div>
-                        <p class="text-gray-600 text-sm mb-4">Legendarna bułka, mięso, świeża cebulka, sałata, pomidor i nasz sekretny sos. Smak dzieciństwa!</p>
+                        <p class="text-gray-600 text-sm mb-4">Legendarna chrupiąca bułka z sezamem, mięso, ser, sosy i kapusta - klasyka w każdym kęsie!</p>
                         <div class="flex justify-between items-center mt-4 pt-4 border-t border-gray-100">
+                            <span class="text-sm text-gray-500">Cena (średni):</span>
                             <span class="text-2xl font-extrabold text-brand-dark">15 zł</span>
                         </div>
                     </div>
                 </div>
 
-                <!-- Menu Item 2 -->
+                <!-- Pozycja 2 -->
                 <div class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-shadow group">
-                    <div class="h-48 overflow-hidden bg-gray-200">
-                         <img src="https://images.unsplash.com/photo-1554508493-27e1f7c8ec8d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Zestaw McGaś" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="h-64 overflow-hidden bg-gray-200">
+                         <img src="zapiekanka.png" alt="Zapiekanka" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                     </div>
                     <div class="p-6">
-                        <h3 class="text-xl font-bold text-gray-900 mb-2">Zestaw Nostalgia</h3>
-                        <p class="text-gray-600 text-sm mb-4">Klasyczny średni hamburger ze wszystkimi dodatkami i cebulką + Duża Coca-Cola.</p>
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Klasyczna Zapiekanka</h3>
+                        </div>
+                        <p class="text-gray-600 text-sm mb-4">Długa zapiekanka prosto z pieca. Solidna porcja pieczarek, ciągnący się ser i pyszny ketchup.</p>
                         <div class="flex justify-between items-center mt-4 pt-4 border-t border-gray-100">
-                            <span class="text-2xl font-extrabold text-brand-dark">25 zł</span>
+                            <span class="text-sm text-gray-500">Cena:</span>
+                            <span class="text-2xl font-extrabold text-brand-dark">11 zł</span>
                         </div>
                     </div>
                 </div>
-
-                <!-- Menu Item 3 -->
-                <div class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-shadow group">
-                    <div class="h-48 overflow-hidden bg-gray-200">
-                         <img src="https://images.unsplash.com/photo-1565299507177-b0ac66763828?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Burger Max" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
-                    </div>
-                    <div class="p-6">
-                        <h3 class="text-xl font-bold text-gray-900 mb-2">Hamburger XXL</h3>
-                        <p class="text-gray-600 text-sm mb-4">Dla tych, którzy mają większy apetyt. Podwójna porcja mięsa, ser, pikle i mnóstwo dodatków.</p>
-                        <div class="flex justify-between items-center mt-4 pt-4 border-t border-gray-100">
-                            <span class="text-2xl font-extrabold text-brand-dark">22 zł</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="text-center mt-12">
-                <p class="text-gray-500 italic mb-4">Posiadamy również frytki, hot-dogi i inne przekąski w ofercie na miejscu.</p>
             </div>
         </div>
     </section>
 
+    <!-- Zdjęcia Menu -->
+    <section id="pelne-menu" class="py-20 bg-brand-dark text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-extrabold text-brand-yellow mb-4">Nasze Pełne Menu</h2>
+                <div class="w-24 h-1 bg-white mx-auto rounded-full mb-6"></div>
+                <p class="text-gray-300">Zobacz nasze tablice z kompletnym cennikiem!</p>
+            </div>
+
+            <!-- Siatka zdjęć menu -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="group relative overflow-hidden rounded-xl border-4 border-brand-red bg-white">
+                    <img src="menu1.png" alt="Menu - Zapiekanki, Hot-dogi" class="w-full object-cover transition-transform duration-500 group-hover:scale-105">
+                </div>
+                
+                <div class="group relative overflow-hidden rounded-xl border-4 border-brand-red bg-white">
+                    <img src="menu2.png" alt="Menu - Zestawy, Jarosze, Frytki" class="w-full object-cover transition-transform duration-500 group-hover:scale-105">
+                </div>
+                
+                <div class="group relative overflow-hidden rounded-xl border-4 border-brand-red bg-white">
+                    <img src="menu3.png" alt="Menu - Hamburgery i Cheeseburgery" class="w-full object-cover transition-transform duration-500 group-hover:scale-105">
+                </div>
+            </div>
+
+            <!-- Tabela ułatwiająca czytanie najpopularniejszych rzeczy na komórce -->
+            <div class="mt-16 max-w-4xl mx-auto bg-gray-900 rounded-2xl p-6 md:p-10 border border-gray-700 shadow-xl">
+                <h3 class="text-2xl font-bold text-center mb-8 border-b border-gray-700 pb-4">Wybrane Zestawy i Ceny</h3>
+                
+                <div class="space-y-4">
+                    <div class="flex justify-between items-center border-b border-gray-800 pb-2">
+                        <div>
+                            <span class="font-bold text-lg">Zestaw Hamburger</span>
+                            <p class="text-sm text-gray-400">hamburger + frytki + napój (Średni / Duży)</p>
+                        </div>
+                        <span class="font-bold text-brand-yellow text-xl">24 zł / 28 zł</span>
+                    </div>
+                    
+                    <div class="flex justify-between items-center border-b border-gray-800 pb-2">
+                        <div>
+                            <span class="font-bold text-lg">Hamburger Wołowy (100% wołowina)</span>
+                            <p class="text-sm text-gray-400">Z dodatkami</p>
+                        </div>
+                        <span class="font-bold text-brand-yellow text-xl">22 zł</span>
+                    </div>
+
+                    <div class="flex justify-between items-center border-b border-gray-800 pb-2">
+                        <div>
+                            <span class="font-bold text-lg">Zapiekanka pieczarki i ser</span>
+                            <p class="text-sm text-gray-400">Klasyczna prosto z pieca</p>
+                        </div>
+                        <span class="font-bold text-brand-yellow text-xl">11 zł</span>
+                    </div>
+
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <span class="font-bold text-lg">Cheeseburger</span>
+                            <p class="text-sm text-gray-400">(Średni / Duży)</p>
+                        </div>
+                        <span class="font-bold text-brand-yellow text-xl">16,50 zł / 21 zł</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
     <!-- Opinie -->
-    <section id="opinie" class="py-20 bg-brand-dark text-white relative overflow-hidden">
-        <!-- Dekoracyjne elementy tła -->
-        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-64 h-64 rounded-full bg-red-600 opacity-20 blur-3xl"></div>
-        <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-64 h-64 rounded-full bg-brand-yellow opacity-20 blur-3xl"></div>
-        
+    <section id="opinie" class="py-20 bg-white relative overflow-hidden">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="text-center mb-16">
                 <div class="flex justify-center items-center gap-2 text-brand-yellow mb-2 text-3xl">
@@ -211,72 +262,72 @@
                     <i class="fa-solid fa-star"></i>
                     <i class="fa-solid fa-star-half-stroke"></i>
                 </div>
-                <h2 class="text-4xl font-extrabold mb-4">Ocena 4,4 / 5</h2>
-                <p class="text-gray-300">Potwierdzone przez 380 osób w Google Maps</p>
+                <h2 class="text-4xl font-extrabold text-brand-dark mb-4">Ocena 4,4 / 5</h2>
+                <p class="text-gray-500">Potwierdzone przez ponad 380 opinii Google</p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
                 <!-- Opinia 1 -->
-                <div class="bg-gray-800 p-8 rounded-2xl border border-gray-700">
+                <div class="bg-gray-50 p-8 rounded-2xl border border-gray-200 hover:shadow-lg transition-shadow">
                     <div class="flex items-center gap-4 mb-6">
-                        <div class="w-12 h-12 bg-gray-600 rounded-full flex items-center justify-center font-bold text-xl">K</div>
+                        <div class="w-12 h-12 bg-gray-300 rounded-full flex items-center justify-center font-bold text-xl text-gray-700">K</div>
                         <div>
-                            <h4 class="font-bold">Katarzyna Maciejska</h4>
+                            <h4 class="font-bold text-gray-900">Katarzyna Maciejska</h4>
                             <div class="text-brand-yellow text-sm">
                                 <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
                             </div>
                         </div>
                     </div>
-                    <p class="text-gray-300 text-sm leading-relaxed italic">
+                    <p class="text-gray-600 text-sm leading-relaxed italic">
                         "Polecam to miejsce. Od bardzo wielu lat nic się nie zmieniło a nawet smak ten sam. Pani która mnie obsługiwała bardzo sympatyczna. W cenie 25zl kupiłam dużą coca cole oraz klasycznego średniego hamburgera z dodatkami i cebulką..."
                     </p>
                 </div>
 
                 <!-- Opinia 2 -->
-                <div class="bg-gray-800 p-8 rounded-2xl border border-gray-700">
+                <div class="bg-gray-50 p-8 rounded-2xl border border-gray-200 hover:shadow-lg transition-shadow">
                     <div class="flex items-center gap-4 mb-6">
-                        <div class="w-12 h-12 bg-gray-600 rounded-full flex items-center justify-center font-bold text-xl">U</div>
+                        <div class="w-12 h-12 bg-gray-300 rounded-full flex items-center justify-center font-bold text-xl text-gray-700">U</div>
                         <div>
-                            <h4 class="font-bold">Usui Yamamoto</h4>
-                            <p class="text-xs text-gray-400">Lokalny przewodnik</p>
+                            <h4 class="font-bold text-gray-900">Usui Yamamoto</h4>
+                            <p class="text-xs text-gray-500">Lokalny przewodnik</p>
                             <div class="text-brand-yellow text-sm">
                                 <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
                             </div>
                         </div>
                     </div>
-                    <p class="text-gray-300 text-sm leading-relaxed italic">
-                        "Opinie które mówią o zdrowym jedzeniu i hamburgerze 100% wołowina są śmieszne... tutaj ma być jak w latach 90. Szybko, tanio i byle jak... a tym wszystkim przywoływać smaki dzieciństwa. Mc Gaś niezmiennie od lat najlepszy, smakuje ciągle tak samo i tak ma być 🙂"
+                    <p class="text-gray-600 text-sm leading-relaxed italic">
+                        "Opinie które mówią o zdrowym jedzeniu i hamburgerze 100% wołowina są śmieszne... tutaj ma być jak w latach 90. Szybko, tanio i byle jak... a tym wszystkim przywoływać smaki dzieciństwa. Mc Gaś niezmiennie od lat najlepszy..."
                     </p>
                 </div>
 
                 <!-- Opinia 3 -->
-                <div class="bg-gray-800 p-8 rounded-2xl border border-gray-700">
+                <div class="bg-gray-50 p-8 rounded-2xl border border-gray-200 hover:shadow-lg transition-shadow">
                     <div class="flex items-center gap-4 mb-6">
-                        <div class="w-12 h-12 bg-gray-600 rounded-full flex items-center justify-center font-bold text-xl">S</div>
+                        <div class="w-12 h-12 bg-gray-300 rounded-full flex items-center justify-center font-bold text-xl text-gray-700">S</div>
                         <div>
-                            <h4 class="font-bold">Sylwester Kocjan</h4>
-                            <p class="text-xs text-gray-400">Lokalny przewodnik</p>
+                            <h4 class="font-bold text-gray-900">Sylwester Kocjan</h4>
+                            <p class="text-xs text-gray-500">Lokalny przewodnik</p>
                             <div class="text-brand-yellow text-sm">
                                 <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
                             </div>
                         </div>
                     </div>
-                    <p class="text-gray-300 text-sm leading-relaxed italic">
+                    <p class="text-gray-600 text-sm leading-relaxed italic">
                         "Bardzo smaczne dania z świetnym stosunkiem ceny do jakości, produkty świeże i bardzo dobrze komponujące się razem, na pewno kiedyś wrócę by znowu zasmakować tego pysznego jedzenia. Serdecznie polecam"
                     </p>
                 </div>
             </div>
             
             <div class="mt-12 text-center">
-                <a href="#" class="inline-flex items-center gap-2 text-white hover:text-brand-yellow transition-colors border border-gray-600 px-6 py-3 rounded-full hover:border-brand-yellow">
-                    <i class="fa-brands fa-google"></i> Przeczytaj wszystkie 380 opinii
+                <a href="#" class="inline-flex items-center gap-2 text-brand-dark hover:text-brand-red transition-colors border border-gray-300 px-6 py-3 rounded-full font-semibold hover:border-brand-red">
+                    <i class="fa-brands fa-google text-blue-500"></i> Przeczytaj wszystkie opinie
                 </a>
             </div>
         </div>
     </section>
 
     <!-- Kontakt i Info -->
-    <section id="kontakt" class="py-20 bg-white">
+    <section id="kontakt" class="py-20 bg-gray-100">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="bg-brand-red rounded-3xl overflow-hidden shadow-2xl flex flex-col lg:flex-row">
                 
@@ -317,7 +368,7 @@
                         </div>
                     </div>
 
-                    <div class="flex gap-4 mt-10">
+                    <div class="flex flex-wrap gap-3 mt-10">
                         <span class="bg-white/20 px-4 py-2 rounded-full text-sm font-semibold flex items-center gap-2">
                             <i class="fa-solid fa-check text-green-300"></i> Na miejscu
                         </span>
@@ -330,10 +381,8 @@
                     </div>
                 </div>
 
-                <!-- Mapa -->
+                <!-- Mapa placeholder -->
                 <div class="lg:w-1/2 min-h-[400px] bg-gray-200 relative">
-                    <!-- Zamiast iframe mapy (który wymagałby Twojego API/dokładnej lokalizacji), 
-                         wstawiono tu interaktywny przycisk nawigacji na tle mapy dla podglądu -->
                     <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1524661135-423995f22d0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80')] bg-cover bg-center opacity-50 grayscale mix-blend-multiply"></div>
                     <div class="absolute inset-0 flex items-center justify-center p-6">
                         <div class="bg-white p-6 rounded-2xl shadow-2xl text-center max-w-sm w-full relative z-10">
@@ -341,7 +390,7 @@
                                 <i class="fa-solid fa-map-location-dot animate-bounce"></i>
                             </div>
                             <h3 class="font-bold text-gray-900 text-xl mb-2">Znajdź nas na Rynku!</h3>
-                            <p class="text-gray-500 mb-6 text-sm">2F37+2J Wodzisław Śląski</p>
+                            <p class="text-gray-500 mb-6 text-sm">Wodzisław Śląski</p>
                             <a href="https://maps.google.com/?q=McGaś+Rynek+30+Wodzisław+Śląski" target="_blank" class="block w-full bg-blue-600 text-white font-bold py-3 rounded-xl hover:bg-blue-700 transition shadow-lg">
                                 <i class="fa-solid fa-location-arrow mr-2"></i> Wyznacz trasę
                             </a>
@@ -361,12 +410,12 @@
                 <span class="font-bold text-white tracking-wider">McGaś Wodzisław Śląski</span>
             </div>
             <div class="text-sm">
-                &copy; 2026 Restauracja McGaś. Prawa do recenzji należą do ich autorów (Google Maps).
+                &copy; 2026 Restauracja McGaś. Prawa do recenzji należą do ich autorów.
             </div>
         </div>
     </footer>
 
-    <!-- Skrypt do mobilnego menu -->
+    <!-- Skrypt mobilnego menu -->
     <script>
         const mobileMenuBtn = document.getElementById('mobile-menu-btn');
         const mobileMenu = document.getElementById('mobile-menu');
@@ -375,7 +424,6 @@
             mobileMenu.classList.toggle('hidden');
         });
 
-        // Ukryj menu mobilne po kliknięciu w link
         const mobileLinks = mobileMenu.querySelectorAll('a');
         mobileLinks.forEach(link => {
             link.addEventListener('click', () => {
@@ -385,4 +433,3 @@
     </script>
 </body>
 </html>
-
